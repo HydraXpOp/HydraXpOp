@@ -92,23 +92,79 @@ My current web development skills are an important part of my technical foundati
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Project — JGPT
 
-### 🚗 AUTOHAUS — My Favorite Car Store
+### 🤖 JGPT — My Personal AI Assistant
 
-A personal car-store project built with HTML, CSS, Bootstrap, and JavaScript.
+**One of my most ambitious and technically challenging projects so far.**
 
-**Features include:**
+JGPT is a full-stack, web-based AI chatbot that I designed and developed to create a personal AI assistant with its own interface, backend infrastructure, database, and AI integration.
 
-- Responsive user interface
-- Dynamic product cards
-- Product search
-- Adding and removing products
-- Stock availability handling
-- Custom styling and interactive elements
+This project represents an important milestone in my programming journey because it brings together multiple areas of software development into one application.
 
-🔗 [View Repository](https://github.com/HydraXpOp/My-favorite-car-store)
+Rather than building just another chatbot interface, I worked on connecting frontend technologies, backend logic, database management, user authentication, and external AI services to create a complete AI-powered application.
 
+### ✨ What Makes JGPT Special?
+
+- **AI Integration:** Connected to Cloudflare Workers AI using the GLM-4.7 Flash model.
+- **Full-Stack Architecture:** Built with PHP, MySQL, JavaScript, HTML, and CSS.
+- **User Authentication:** Registration, login, and user session management.
+- **Personal Conversations:** Each user has their own conversations and chat history.
+- **Conversation Management:** Create, load, and delete conversations.
+- **Markdown Support:** Render formatted AI responses, lists, and code blocks.
+- **Modern UI/UX:** Custom Sakura × Aqua visual identity.
+- **Dark & Light Themes:** Theme switching with persistent preferences.
+- **Responsive Interface:** Designed for desktop, tablet, and mobile devices.
+- **Usage Management:** Configurable daily and per-minute request limits.
+- **Rate Limiting:** Additional controls to help prevent excessive requests and authentication abuse.
+- **Hosting Compatibility:** Designed to work with local XAMPP environments and Apache-based shared hosting such as cPanel.
+
+### 🛠️ Technologies Behind JGPT
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+### 🧠 What I Learned From Building JGPT
+
+Working on JGPT has pushed me beyond basic frontend development and helped me explore several important software engineering concepts:
+
+- Designing and connecting frontend and backend components.
+- Building server-side application logic with PHP.
+- Managing relational databases with MySQL.
+- Integrating external AI APIs.
+- Handling asynchronous requests and API responses.
+- Managing user-specific data and conversations.
+- Implementing request limits and basic abuse prevention.
+- Organizing application configuration and sensitive credentials.
+- Debugging real-world integration and hosting problems.
+- Thinking about maintainability, reliability, and application architecture.
+
+### 🎯 Why I Built It
+
+I wanted to challenge myself by building something more complex than a typical learning project.
+
+JGPT gave me the opportunity to turn the concepts I had learned into a practical application and experience the difficulties of bringing multiple technologies together.
+
+It is an ongoing learning project, and I intend to keep improving its functionality, reliability, security, and overall user experience.
+
+**For me, JGPT is more than a chatbot project. It is an important step toward becoming a software engineer and eventually exploring the deeper world of Artificial Intelligence.**
+
+🔗 **[Explore JGPT on GitHub](https://github.com/HydraXpOp/JGPT-Chatbot)**
+
+---
+
+### 🚗 Other Project — AUTOHAUS
+
+**My Favorite Car Store**
+
+A personal car-store application built with HTML, CSS, Bootstrap, and JavaScript.
+
+[View Repository](https://github.com/HydraXpOp/My-favorite-car-store)
 ---
 
 ## 🌍 Languages
