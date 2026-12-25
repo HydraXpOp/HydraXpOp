@@ -1,10 +1,12 @@
 # Hi, I'm Alireza! 👋
 
-### Student Developer | Aspiring Engineer | Future Japan Student 🇯🇵
+### Student Developer | Aspiring Engineer | Future University Student in Japan 🇯🇵
 
-I'm a student who is passionate about technology, engineering, mathematics, and software development.
+I'm a student passionate about technology, engineering, mathematics, and computer science.
 
-My main academic ambition is to study in Japan through the **MEXT Undergraduate Scholarship**. Alongside this goal, I'm building my programming skills and working on practical projects to develop a strong technical foundation.
+My biggest ambition is to study in Japan through the **MEXT Undergraduate Scholarship** and build a strong academic foundation in engineering and technology.
+
+Alongside my academic journey, I'm developing my programming skills, exploring new technologies, and building practical projects.
 
 ---
 
@@ -12,25 +14,36 @@ My main academic ambition is to study in Japan through the **MEXT Undergraduate 
 
 ### 🥇 Plan A — Study in Japan 🇯🇵
 
-My primary goal is to earn the **MEXT Undergraduate Scholarship** and pursue a bachelor's degree in Japan.
+My primary goal is to pursue an undergraduate degree in Japan through the **MEXT Scholarship Program**.
 
 My planned academic path:
 
-- Study Mathematics and Physics in high school.
-- Prepare for the MEXT Undergraduate Scholarship.
-- Aim for the Mathematics / Physics pathway under **Natural Sciences A**.
-- Explore three engineering fields for my undergraduate studies:
+- Strengthen my knowledge of Mathematics and Physics.
+- Prepare academically for the MEXT Undergraduate Scholarship.
+- Aim for the Natural Sciences A examination pathway.
+- Explore engineering fields such as:
   - Electrical Engineering
   - Electronics Engineering
-  - Software Engineering
+  - Information Engineering
+- Improve my English and Japanese language skills.
+- Prepare for university studies and academic life in Japan.
 
-I'm also learning Japanese and improving my English to prepare for my future studies in Japan.
+Japan represents my primary academic and long-term career ambition.
 
-### 🥈 Plan B — Programming & Software Development 💻
+### 🥈 Plan B — Python & Artificial Intelligence 🤖
 
-Programming is my alternative career path and an important skill I'm developing alongside my academic goals.
+My second major goal is to develop skills in Python programming and Artificial Intelligence.
 
-I want to become a capable software developer, build real-world applications, create a strong portfolio, and continuously improve my problem-solving skills.
+My interests include:
+
+- Learning Python from the fundamentals.
+- Developing strong programming and problem-solving skills.
+- Understanding the foundations of Artificial Intelligence.
+- Exploring Machine Learning and related technologies.
+- Building practical AI-powered projects.
+- Understanding how intelligent systems work behind the scenes.
+
+I want to gradually develop the knowledge and skills needed to work with modern AI technologies.
 
 ---
 
@@ -38,7 +51,7 @@ I want to become a capable software developer, build real-world applications, cr
 
 I'm currently studying web development through the **CIW course**.
 
-I've completed its Frontend Development section and recently started the PHP section. I've also completed my first PHP lesson.
+I've completed the Frontend Development section and started learning PHP.
 
 ### Technologies I've Worked With
 
@@ -46,6 +59,7 @@ I've completed its Frontend Development section and recently started the PHP sec
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -61,19 +75,20 @@ I've completed its Frontend Development section and recently started the PHP sec
 - Working with APIs and JSON
 - Error Handling and Loading States
 
-I'm still improving my JavaScript skills, especially my ability to write code independently and solve problems without relying on step-by-step tutorials.
+I'm continuously improving my ability to write code independently, understand programming concepts, and solve problems without relying entirely on tutorials.
 
-### 📚 What's Next?
+### 📚 My Learning Roadmap
 
-My planned learning roadmap:
+My current and planned learning path:
 
 1. Complete the PHP section of CIW.
-2. Learn React.
-3. Learn Next.js.
-4. Explore TypeScript if I have enough time.
-5. Possibly explore Artificial Intelligence in the future.
+2. Strengthen my existing web development skills.
+3. Continue learning modern frontend technologies.
+4. Learn Python from the fundamentals.
+5. Study the foundations of Artificial Intelligence.
+6. Explore Machine Learning and build practical projects.
 
-AI is an interesting field to me, but it isn't my current priority. My main focus is completing my web development learning path first.
+My current web development skills are an important part of my technical foundation, and I intend to keep improving them while expanding into Python and AI.
 
 ---
 
@@ -108,14 +123,24 @@ A personal car-store project built with HTML, CSS, Bootstrap, and JavaScript.
 
 ## 🧠 How I Learn
 
-I believe the best way to learn programming is by building things.
+I believe the best way to learn technology is through experimentation and practical projects.
 
-I enjoy experimenting with code, debugging problems, understanding how things work behind the scenes, and turning what I learn into practical projects.
+I enjoy:
 
-I'm not just interested in learning technologies; I want to understand the logic behind them and become better at solving problems.
+- Building real-world applications.
+- Exploring how technologies work behind the scenes.
+- Debugging and solving programming problems.
+- Learning mathematics and understanding logical concepts.
+- Exploring new areas of computer science and engineering.
+
+My goal is not simply to learn different programming languages, but to understand the concepts behind them and develop the ability to create meaningful solutions.
 
 ---
 
 ### Thanks for visiting my profile! ⭐
 
-I'm still at the beginning of my journey, but I'm working consistently toward my goals — one project, one lesson, and one step at a time.
+I'm working toward two major ambitions: studying in Japan and becoming a skilled engineer with strong programming and AI knowledge.
+
+Every lesson, project, and challenge brings me one step closer to these goals.
+
+**One step at a time. One goal at a time. 🇯🇵**
